@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Yaroslav 👋
 
-<!--
-**TurchynYaroslav/TurchynYaroslav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer focused on building clean, scalable, and production-ready web applications.
 
-Here are some ideas to get you started:
+## 🧠 About Me
+- Frontend developer (React / TypeScript)
+- Strong focus on component architecture and UI quality
+- Experience with real-world SaaS landing pages
+- Care about clean code, Git history, and product polish
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- React
+- TypeScript
+- Tailwind CSS
+- Vite
+- Git / GitHub
+- Vercel
+
+## 🚀 Featured Project
+### PricePilot — SaaS Landing Page
+Interactive SaaS landing page with pricing calculator.
+
+🔗 Live Demo: https://pricepilot-xi.vercel.app  
+📦 Repository: https://github.com/TurchynYaroslav/pricepilot
+
+## 📫 Contact
+- GitHub: https://github.com/TurchynYaroslav
